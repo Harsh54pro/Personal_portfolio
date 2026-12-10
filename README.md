@@ -1,5 +1,7 @@
 # Portfolio Laboratory (beta 0.1)
 
+An interactive Pokémon FireRed-inspired personal portfolio built with React, featuring pixel-art environments, animated characters, and RPG-style exploration.
+
 An interactive personal portfolio built as a retro top-down RPG laboratory. A visitor scrolls to walk a trainer from outside the lab, up the entrance hall, to the professor. After the professor's introduction, labelled objects unlock. Clicking an object makes the trainer walk to it and opens a small in-game window.
 
 The project brief and contract are in [AGENTS.md](AGENTS.md).
