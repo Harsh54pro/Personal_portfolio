@@ -1,0 +1,29 @@
+{
+  "background": "background.png",
+  "props": [
+    {
+      "file": "tree-1.png",
+      "x": 0,
+      "y": 0,
+      "baseY": 32
+    },
+    {
+      "file": "tree-2.png",
+      "x": 176,
+      "y": 0,
+      "baseY": 32
+    },
+    {
+      "file": "tree-3.png",
+      "x": 0,
+      "y": 48,
+      "baseY": 80
+    },
+    {
+      "file": "tree-4.png",
+      "x": 176,
+      "y": 48,
+      "baseY": 80
+    }
+  ]
+}

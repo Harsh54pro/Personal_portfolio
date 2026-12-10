@@ -1,0 +1,23 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.env
+.env.*
+.vite/
+coverage/
+
+# Downloaded game source is a local reference, outside the portfolio release.
+pokefirered-master/
+
+# Reference screenshots and downloaded tilesets contain third-party art: keep them local.
+docs/references/*
+!docs/references/tilesets/
+docs/references/tilesets/*
+!docs/references/tilesets/README.md
+
+# Owner's private documents (offer letter, recommendation letters, score reports): never publish.
+my_portfolio_document/
+
+# Local Claude/editor settings.
+.claude/settings.local.json

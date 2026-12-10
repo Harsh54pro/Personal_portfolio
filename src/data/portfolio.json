@@ -1,0 +1,307 @@
+{
+  "owner": {
+    "displayName": "Harsh Ranjan"
+  },
+  "resources": [
+    {
+      "label": "GitHub profile",
+      "url": "https://github.com/Harsh54pro"
+    },
+    {
+      "label": "Certificates",
+      "url": "https://drive.google.com/drive/folders/114H501kJ8zE_o-ZqL03e7nn0vV4eyizY?usp=drive_link",
+      "description": "My certificates (Google Drive)."
+    },
+    {
+      "label": "M&A & LBO Valuation · IB Insights",
+      "url": "https://drive.google.com/drive/folders/1DrMGcvWCV1LDY0_5Xlg8O4ClX-SZB72P?usp=drive_link",
+      "dates": "Jul 2025 – Oct 2025",
+      "points": [
+        "Applied a detailed DCF valuation to Air India, estimating ₹21,120 Cr: 14.74% above the actual ₹18,000 Cr acquisition valuation",
+        "Benchmarked with trading comps and precedent transactions: Air India at 9.56x EV/Revenue vs a 1.1x industry average, a 770% premium",
+        "Built a 5-year LBO model for Blackstone–ROIC, generating a 10.21% IRR and 1.6x MOIC vs the actual $17.50/share purchase price"
+      ]
+    },
+    {
+      "label": "Persistent Systems · Equity Research",
+      "url": "https://drive.google.com/drive/folders/1WMOHpS-QNjbRQbv_JEmyJk16Mnt_Hgfr?usp=drive_link",
+      "dates": "Oct 2025 – Nov 2025",
+      "description": "Final project under Prof. G. S. Hiremath.",
+      "points": [
+        "Fundamental analysis: business model, segment and geographic revenue mix, strategic partnerships and financial performance",
+        "Multi-model valuation (Adjusted Present Value and Residual Income): implied value of ₹5,403 – ₹5,567 per share",
+        "Against a market price of ₹6,039 the stock was overvalued, leading to a Sell recommendation"
+      ]
+    },
+    {
+      "label": "ITC · Valuation",
+      "url": "https://drive.google.com/drive/folders/10M5Dp7Ef471SGBH9S-uDGHZ0FQG2fhmu?usp=drive_link",
+      "description": "Valuation files (Google Drive)."
+    },
+    {
+      "label": "Zomathon · The Data Hackathon",
+      "dates": "Feb 2026",
+      "points": [
+        "Diagnosed 3 structural KPT failures that corrupted labels (unseen kitchen load, static dispatch) and designed KPTS+, a signal-layer fix with no core-ML changes",
+        "Built a GPS-telemetry engine (5-state rider model) to replace merchant-reported \"food ready\" timestamps, fixing label bias",
+        "Simulated KPTS+ with discrete-event modelling (15 restaurants, 35 riders, Poisson demand): 40–45% lower average rider wait and more stable P90 ETA"
+      ]
+    },
+    {
+      "label": "Competition files",
+      "url": "https://drive.google.com/drive/folders/1-o9M8tqV640d2k3xRZ3vKiPon16HFRUP?usp=drive_link",
+      "description": "Competition submissions (Google Drive)."
+    },
+    {
+      "label": "Bachelor's Thesis · Indian G-Sec yields",
+      "dates": "Sep 2025 – Apr 2026",
+      "description": "Under Prof. Krittika Banerjee.",
+      "points": [
+        "Analysed 1,310 Indian G-Sec auctions (2016–2025) across five maturity segments: repo rate, CPI inflation and US bond yields",
+        "Regression models explaining 64.4% of yield variation; pass-through of 0.97 at the short end, falling to 0.25–0.33 for 20+ year securities",
+        "Multi-factor Ornstein–Uhlenbeck model with 10,000 Monte Carlo paths over 60 months; stress tests showed a 260 bps spread across scenarios"
+      ]
+    },
+    {
+      "label": "Causal Uplift Modelling on an Advertising RCT (13.9M rows)",
+      "dates": "Jun 2026",
+      "description": "Self project.",
+      "points": [
+        "Diagnosed a compliance-bias error in the Criteo uplift benchmark: 11 of 12 covariates skewed (1.43 SMD) vs 0 of 12 for assignment",
+        "Fixed identification with IV/LATE on the full 13.98M rows: the standard method overstated the ad effect 1.62x (5.18pp vs 3.20pp, 95% CI [3.01, 3.38])",
+        "Benchmarked S/T/X/DR-learners (Qini and bootstrap CIs from scratch); turned the ranking into a budget policy: top 23.2%, 5x profit ($158K vs $32K)"
+      ]
+    },
+    {
+      "label": "LendingClub Loan Default Prediction",
+      "dates": "May 2025",
+      "description": "Self project.",
+      "points": [
+        "Leakage-aware credit-risk pipeline on 395,754 LendingClub loans, using only application-time data",
+        "Calibrated LightGBM and XGBoost: 0.723 ROC-AUC, 0.037 above LendingClub's sub-grade benchmark; 0.711 out-of-time ROC-AUC",
+        "Optimised approval thresholds for portfolio profit: $2.6M over approve-all on 59,364 test loans (assumed 60% default loss)"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "title": "Passed CFA Level I",
+      "date": "May 2026",
+      "description": "Score 1665 (minimum passing score 1600), with above 70% in Quantitative Methods, Economics, FSA, Equity, Derivatives, Corporate Issuers, Fixed Income, Alternatives and Portfolio Management.",
+      "evidence": {
+        "label": "Certificates",
+        "url": "https://drive.google.com/drive/folders/114H501kJ8zE_o-ZqL03e7nn0vV4eyizY?usp=drive_link"
+      }
+    },
+    {
+      "title": "NISM certifications",
+      "description": "NISM-XV Research Analyst, NISM-V-A Mutual Fund Distributors and NISM-VIII Equity Derivatives.",
+      "evidence": {
+        "label": "Certificates",
+        "url": "https://drive.google.com/drive/folders/114H501kJ8zE_o-ZqL03e7nn0vV4eyizY?usp=drive_link"
+      }
+    },
+    {
+      "title": "Research paper published",
+      "date": "2025",
+      "description": "Ranjan, H. & Dwivedi, S. (2025). Detecting LLM-Generated Fake Reviews: A Leakage-Free Multi-Model Framework. International Journal of Engineering and Information Management, 1(4).",
+      "evidence": {
+        "label": "DOI 10.52756/ijeim.2025.v01.i04.003",
+        "url": "https://doi.org/10.52756/ijeim.2025.v01.i04.003"
+      }
+    }
+  ],
+  "goals": {
+    "updatedAt": "Not yet updated",
+    "placeholder": true,
+    "items": [
+      {
+        "title": "Weekly goal",
+        "period": "weekly",
+        "status": "in-progress",
+        "description": "Placeholder weekly goal.",
+        "placeholder": true
+      },
+      {
+        "title": "Monthly goal",
+        "period": "monthly",
+        "status": "not-started",
+        "description": "Placeholder monthly goal.",
+        "placeholder": true
+      }
+    ]
+  },
+  "books": [
+    {
+      "title": "Book title",
+      "author": "Author",
+      "status": "read",
+      "recommendation": "Placeholder — who would you recommend it to?",
+      "placeholder": true
+    },
+    {
+      "title": "Book title",
+      "author": "Author",
+      "status": "reading",
+      "placeholder": true
+    },
+    {
+      "title": "Book title",
+      "author": "Author",
+      "status": "planned",
+      "placeholder": true
+    }
+  ],
+  "extracurriculars": [
+    {
+      "title": "Weightlifting & Powerlifting",
+      "description": "Competitive lifting for my district, my state and IIT Kharagpur.",
+      "achievements": [
+        "Gold in the Patna District Weightlifting championship; represented Bihar at the state-level competition",
+        "Represented IIT Kharagpur at the Inter-IIT 2024",
+        "Gold medals at Parakram, IIT (ISM) Dhanbad",
+        "1st place in Powerlifting and 3rd place in Weightlifting, contributing to the institute's overall performance"
+      ]
+    },
+    {
+      "title": "Sports & Games Secretary",
+      "role": "Secretary",
+      "dates": "General Championship 2024",
+      "achievements": [
+        "Oversaw inventory management for multiple sports"
+      ]
+    }
+  ],
+  "internships": [
+    {
+      "title": "Research Intern",
+      "organization": "SRIC, IIT Kharagpur",
+      "start": "Jun 2026",
+      "end": "Jul 2026",
+      "summary": "Technical efficiency in India's organised manufacturing sector, under Prof. Krittika Banerjee (Look Within internship, IoE grant).",
+      "contributions": [
+        "Built an integrated SQL database of 9 years of ASI data, harmonising NIC classifications for 10,000+ establishments",
+        "Developed an analytics pipeline for productivity, labour intensity, wages and gender gaps using GA and LP methods",
+        "Found substantial productivity differences across states, industries and ownership structures"
+      ]
+    },
+    {
+      "title": "Business Analytics Intern",
+      "organization": "Incy Tech Pte Ltd",
+      "start": "Jan 2026",
+      "end": "Mar 2026",
+      "summary": "Commercial viability and scalability of Incy Tech's Thermal Floater for floating renewable energy.",
+      "contributions": [
+        "Built 10-year quarterly financial models: revenue, COGS, operating expenses and cash flows",
+        "LCOE and valuation models comparing the Thermal Floater with floating solar PV (DCF, VC and Scorecard methods)",
+        "Unit economics, sensitivity and market analysis across hardware, leasing and FPV markets"
+      ]
+    },
+    {
+      "title": "Data Analytics Intern",
+      "organization": "AROGO AI",
+      "start": "Dec 2025",
+      "end": "Jan 2026",
+      "summary": "Startup India-registered venture building an AI digital scribe that turns doctor–patient conversations into clinical documentation.",
+      "contributions": [
+        "Web-scraped drug and diagnostic data into a structured medical knowledge base to improve transcription of complex medicine names",
+        "Managed team analytics and task workflows in ClickUp; tested AI transcription tools on medical terminology",
+        "Primary research with doctors, turning clinical workflow needs into product inputs"
+      ]
+    },
+    {
+      "title": "Research Intern",
+      "organization": "IIM Ranchi",
+      "start": "May 2025",
+      "end": "Oct 2025",
+      "summary": "\"Detecting LLM-Generated Fake Reviews: A Leakage-Free Multi-Model Framework\", under Dr. Sobhan Sarkar; published in IJEIM (2025).",
+      "contributions": [
+        "Designed a multi-model architecture combining XGBoost, ELECTRA and DeBERTa",
+        "Established leakage-free validation protocols and blind statistical testing",
+        "Analysed trade-offs between model accuracy, scalability and economic feasibility"
+      ],
+      "links": [
+        {
+          "label": "Paper (DOI)",
+          "url": "https://doi.org/10.52756/ijeim.2025.v01.i04.003"
+        }
+      ]
+    },
+    {
+      "title": "Project Intern",
+      "organization": "Ingenium Consultancy · Urban Company project",
+      "start": "May 2025",
+      "end": "Jun 2025",
+      "summary": "Market feasibility of Urban Company's tier-2 city expansion.",
+      "contributions": [
+        "Cleaned demographic and geospatial data for 500+ pincodes across 6 cities",
+        "Analysed AC pricing and influencer metrics with pivot tables and 9+ KPIs, verifying >4% engagement for strategic selection"
+      ]
+    },
+    {
+      "title": "Research Intern",
+      "organization": "SJM School of Management, IIT Bombay",
+      "start": "Apr 2024",
+      "summary": "Decision-making research with eye-tracking studies, in Dr. Tarikere T. Niranjan's research group.",
+      "contributions": [
+        "Idea generation on operations and supply-chain problems such as stock-flow analysis and overreaction to shortages",
+        "Developed simulation-based solutions for an Executive MBA case study"
+      ]
+    }
+  ],
+  "workExperience": [],
+  "subjects": [
+    {
+      "name": "Finance",
+      "topics": [
+        "Corporate Valuation & Restructuring",
+        "Equity Research",
+        "Derivatives",
+        "Fixed Income Securities",
+        "Financial Management",
+        "Financial Institutions & Markets"
+      ],
+      "evidence": "CFA Level I passed (above 70% in Equity, Derivatives, Fixed Income, FSA, Corporate Issuers, Alternatives and Portfolio Management); NISM XV, V-A and VIII."
+    },
+    {
+      "name": "Economics",
+      "topics": [
+        "Econometric Analysis",
+        "Statistics for Economics",
+        "Advanced Micro & Macroeconomics",
+        "International Economics",
+        "Urban Economics",
+        "Public Policy",
+        "Welfare & Growth Economics"
+      ],
+      "evidence": "BS-MS in Economics, IIT Kharagpur; bachelor's thesis on G-Sec yields; CFA Level I Economics above 70%."
+    },
+    {
+      "name": "Programming & AI",
+      "topics": [
+        "Programming & Data Structures",
+        "Database Systems",
+        "AI for Economics",
+        "AI & Machine Learning"
+      ],
+      "evidence": "Published fake-review detection paper; causal uplift and credit-risk projects; Zomathon."
+    },
+    {
+      "name": "Mathematics & Statistics",
+      "topics": [
+        "Probability & Statistics",
+        "Linear Algebra",
+        "Applied Statistical Inference"
+      ],
+      "evidence": "CFA Level I Quantitative Methods above 70%."
+    },
+    {
+      "name": "BS-MS Economics, IIT Kharagpur",
+      "stat": {
+        "value": 7.83,
+        "scale": 10,
+        "criteria": "CGPA as stated on my CV"
+      }
+    }
+  ]
+}

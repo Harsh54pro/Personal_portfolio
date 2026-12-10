@@ -1,0 +1,59 @@
+{
+  "background": "background.png",
+  "props": [
+    {
+      "file": "capsule-machine.png",
+      "x": 16,
+      "y": 48,
+      "baseY": 88
+    },
+    {
+      "file": "glass-table.png",
+      "x": 128,
+      "y": 64,
+      "baseY": 88
+    },
+    {
+      "file": "entrance-shelves-left.png",
+      "x": 0,
+      "y": 112,
+      "baseY": 144
+    },
+    {
+      "file": "entrance-shelves-right.png",
+      "x": 128,
+      "y": 112,
+      "baseY": 144
+    },
+    {
+      "file": "pokedex-1.png",
+      "x": 64,
+      "y": 16,
+      "baseY": 32
+    },
+    {
+      "file": "pokedex-2.png",
+      "x": 80,
+      "y": 16,
+      "baseY": 32
+    },
+    {
+      "file": "ball-1.png",
+      "x": 128,
+      "y": 64,
+      "baseY": 89
+    },
+    {
+      "file": "ball-2.png",
+      "x": 144,
+      "y": 64,
+      "baseY": 89
+    },
+    {
+      "file": "ball-3.png",
+      "x": 160,
+      "y": 64,
+      "baseY": 89
+    }
+  ]
+}

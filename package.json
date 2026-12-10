@@ -1,0 +1,32 @@
+{
+  "name": "portfolio-laboratory",
+  "private": true,
+  "version": "0.1.0-beta",
+  "type": "module",
+  "description": "Interactive, retro top-down RPG laboratory portfolio (static site for GitHub Pages).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p scripts/tsconfig.json --noEmit",
+    "content": "python scripts/content-workbook.py",
+    "art:placeholders": "node scripts/export-art.mjs",
+    "art:firered": "python scripts/import-firered.py",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@fontsource/pixelify-sans": "5.3.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "typescript": "7.0.2",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
+  }
+}

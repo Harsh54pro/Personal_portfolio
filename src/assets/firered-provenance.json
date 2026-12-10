@@ -1,0 +1,305 @@
+{
+  "source": "Owner-supplied pokefirered-master (FireRed/LeafGreen decompilation)",
+  "method": "Source indexed pixels + source JASC palettes; native size, no resampling. Character frames padded transparently.",
+  "characters": {
+    "trainer": {
+      "file": "graphics/object_events/pics/people/red_normal.png",
+      "palette": "graphics/object_events/palettes/player.pal",
+      "frames": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          7,
+          8
+        ]
+      ]
+    },
+    "professor": {
+      "file": "graphics/object_events/pics/people/prof_oak.png",
+      "palette": "graphics/object_events/palettes/npc_white.pal",
+      "frames": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          7,
+          8
+        ]
+      ]
+    },
+    "aideMan": {
+      "file": "graphics/object_events/pics/people/scientist.png",
+      "palette": "graphics/object_events/palettes/npc_white.pal",
+      "frames": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          7,
+          8
+        ]
+      ]
+    },
+    "aideWoman": {
+      "file": "graphics/object_events/pics/people/worker_f.png",
+      "palette": "graphics/object_events/palettes/npc_green.pal",
+      "frames": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          7,
+          8
+        ]
+      ]
+    },
+    "neighbour": {
+      "file": "graphics/object_events/pics/people/boy.png",
+      "palette": "graphics/object_events/palettes/npc_green.pal",
+      "frames": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "data/layouts/layouts.json",
+      "sha256": "1e8fdf737b31d269d0b918d4ed88bec8c2701bc7b1cbae2b2e3938bdea3de394"
+    },
+    {
+      "path": "data/layouts/PalletTown/map.bin",
+      "sha256": "b709c6d47d6006ff6402026496a9d0d9caab19a4515b02517eaf049c5f7bf2e0"
+    },
+    {
+      "path": "data/layouts/PalletTown_ProfessorOaksLab/map.bin",
+      "sha256": "a1ca472215cd91f5128360af49880035be67b82fb43120758826a21e6a8d803f"
+    },
+    {
+      "path": "data/tilesets/primary/building/metatiles.bin",
+      "sha256": "6b53b219dcacf26af58c7174279c24a44ad13194c7292c74fcf24c48a1be4b4b"
+    },
+    {
+      "path": "data/tilesets/primary/building/palettes/00.pal",
+      "sha256": "97c5312229b9f5c54479332db0ad032f1808923ea88652bc7ca06a9aed3b822b"
+    },
+    {
+      "path": "data/tilesets/primary/building/palettes/01.pal",
+      "sha256": "b082ec4f245e3ad16fd56f5c472f19fafa9b86329d7293c157b393cf4eab2dcd"
+    },
+    {
+      "path": "data/tilesets/primary/building/palettes/02.pal",
+      "sha256": "6d0e8ae40e5778640a919724f3a598fb502d4bec7ae3afd4e7f3727aab12b969"
+    },
+    {
+      "path": "data/tilesets/primary/building/palettes/03.pal",
+      "sha256": "6ca6e99fdfaaa97f0eb52cfe29c7a7efba6656a96c7a2f792dae6595ccc80fda"
+    },
+    {
+      "path": "data/tilesets/primary/building/palettes/04.pal",
+      "sha256": "4fb18624bf610f9b1f723ac84c96102235c95b8b999272cec34f95f1e314c957"
+    },
+    {
+      "path": "data/tilesets/primary/building/palettes/05.pal",
+      "sha256": "24533c97b243541221c57b3a40801c28dd9b84656ad3115ba8ff31a0f06b6587"
+    },
+    {
+      "path": "data/tilesets/primary/building/palettes/06.pal",
+      "sha256": "7f24d2da1712dc432dc2301072d918551af4c9a5a75df55bac44d7e919d2c8a0"
+    },
+    {
+      "path": "data/tilesets/primary/building/tiles.png",
+      "sha256": "0c6faa0058210ffd5794613c28969d1982737cc3b7d4feeab03a13895c8363f2"
+    },
+    {
+      "path": "data/tilesets/primary/general/metatiles.bin",
+      "sha256": "8d950c1a1f151f5e1bded1ecee165b815c3a4d62b69a4a9cec4f676283f9041e"
+    },
+    {
+      "path": "data/tilesets/primary/general/palettes/00.pal",
+      "sha256": "de073336bb3f0592b6075fb8e4497b8c2ecfdf86a9d29f8c88dbec8702ccc9fc"
+    },
+    {
+      "path": "data/tilesets/primary/general/palettes/01.pal",
+      "sha256": "e5fa084be81a8b081a33de05c13a799778899c4ef750bbb2185f997f9d41dea4"
+    },
+    {
+      "path": "data/tilesets/primary/general/palettes/02.pal",
+      "sha256": "5a45e240ddd7e5b5c9ef403b2f849b8fd4381d21661255ce49aae79ed991a49b"
+    },
+    {
+      "path": "data/tilesets/primary/general/palettes/03.pal",
+      "sha256": "139eddfe3f2a2d1018a736a480efa505231260662cdbaf30e32c173b1d9a6b76"
+    },
+    {
+      "path": "data/tilesets/primary/general/palettes/04.pal",
+      "sha256": "50925427da2fc947ae3915f2d1b1c63e115418e8ce12f374b31a3ed45e932c65"
+    },
+    {
+      "path": "data/tilesets/primary/general/palettes/05.pal",
+      "sha256": "7ab8f3342c37f96f587bff026583e7a5431a10c9f590ac40705b9732a9348098"
+    },
+    {
+      "path": "data/tilesets/primary/general/palettes/06.pal",
+      "sha256": "46af7d618b34a9f330fb154bb4933f171b1947a6d224f8fe9c8ea2a84f461a0d"
+    },
+    {
+      "path": "data/tilesets/primary/general/tiles.png",
+      "sha256": "9ff889d1b9da5383a0cd0c85ac7b791812867804f3a38566b46172087419e0b9"
+    },
+    {
+      "path": "data/tilesets/secondary/lab/metatiles.bin",
+      "sha256": "ad20e1e58ccf29a884170d612fb6e2fef253688678b06dae43ac3e2942a2e8cf"
+    },
+    {
+      "path": "data/tilesets/secondary/lab/palettes/07.pal",
+      "sha256": "c15cf07c858b905d43acdc2cc1aac09a9d706f55a83c602ea666bf72365b630e"
+    },
+    {
+      "path": "data/tilesets/secondary/lab/palettes/08.pal",
+      "sha256": "5a7280e2521982e418151e7056bb3edf48c28abfea25b1280322cf13fa5331fd"
+    },
+    {
+      "path": "data/tilesets/secondary/lab/palettes/09.pal",
+      "sha256": "c5324d9f8aee4ea00a736684a0f9580bdbbbb9a64ba47ff977cd9569132c0e22"
+    },
+    {
+      "path": "data/tilesets/secondary/lab/palettes/10.pal",
+      "sha256": "c5324d9f8aee4ea00a736684a0f9580bdbbbb9a64ba47ff977cd9569132c0e22"
+    },
+    {
+      "path": "data/tilesets/secondary/lab/palettes/11.pal",
+      "sha256": "c5324d9f8aee4ea00a736684a0f9580bdbbbb9a64ba47ff977cd9569132c0e22"
+    },
+    {
+      "path": "data/tilesets/secondary/lab/palettes/12.pal",
+      "sha256": "a48a1fe201ce9f1b1eab1110f6b5af33f685543e89e8353f6ee9fbdddf04d5e9"
+    },
+    {
+      "path": "data/tilesets/secondary/lab/tiles.png",
+      "sha256": "7c05a9933ef15e1d04329734feb135d402d9d7711ea2b9a3d8957c2366bf6bde"
+    },
+    {
+      "path": "data/tilesets/secondary/pallet_town/metatiles.bin",
+      "sha256": "3b7ba7f75fd5d750413fc252519569a9f98fac586d87f62066bdf1e3edf35ca2"
+    },
+    {
+      "path": "data/tilesets/secondary/pallet_town/palettes/07.pal",
+      "sha256": "b9cf2edee66f156d17ad0252cbf82862a807b7805334df817e66ce138f9061ed"
+    },
+    {
+      "path": "data/tilesets/secondary/pallet_town/palettes/08.pal",
+      "sha256": "3f664939118dd2b4f480e041b3db423e05795d06fef0bfdf2d28fa12acbb4598"
+    },
+    {
+      "path": "data/tilesets/secondary/pallet_town/palettes/09.pal",
+      "sha256": "04ac2f7421d737e8006c5d374cc6198eab0005baf4fe3b11b94cea65da53d54e"
+    },
+    {
+      "path": "data/tilesets/secondary/pallet_town/palettes/10.pal",
+      "sha256": "c91f49f35db89d9b314d63341811e95cc0959f9df5df9b2faa6091cc5f3db0dd"
+    },
+    {
+      "path": "data/tilesets/secondary/pallet_town/palettes/11.pal",
+      "sha256": "402a1b250a1fc0abbf8c9f33a1576563e5fae27a5ceaab16a6d6bd96b727c175"
+    },
+    {
+      "path": "data/tilesets/secondary/pallet_town/palettes/12.pal",
+      "sha256": "eb2d1792c862747f587d037336e87445e45bd8b3eaf4a60a554cff2dd88cbbf9"
+    },
+    {
+      "path": "data/tilesets/secondary/pallet_town/tiles.png",
+      "sha256": "321a23f388126175b34b85cf46c2d8f943daab5ee4d0916129c345b99b9108d2"
+    },
+    {
+      "path": "graphics/object_events/palettes/npc_blue.pal",
+      "sha256": "5501ce3105e8adee0807898f23e7afbc64d3023ff92e275103aea3492904d927"
+    },
+    {
+      "path": "graphics/object_events/palettes/npc_green.pal",
+      "sha256": "ec52e39c3691ed5dab197966ce5afcc550fa3c43a8b6eafea89dffef7f32c749"
+    },
+    {
+      "path": "graphics/object_events/palettes/npc_white.pal",
+      "sha256": "364226740461c8f31a71727ed46fd5e3d743582c9e37015f916a216742a61e1f"
+    },
+    {
+      "path": "graphics/object_events/palettes/player.pal",
+      "sha256": "d76189cdedca19ea3c4fb5bc500380a7f6d9dc9ee31e849ec6c67bb88da8a1b1"
+    },
+    {
+      "path": "graphics/object_events/pics/misc/item_ball.png",
+      "sha256": "175afd1c4a7c0d9df6fca9e46386408a621384c7dda9a553830e309545549ba7"
+    },
+    {
+      "path": "graphics/object_events/pics/misc/pokedex.png",
+      "sha256": "14c1dce247e91cd9de3c9d92fd5cbe279fc9dc931844e95ce7aabc28c7e9506a"
+    },
+    {
+      "path": "graphics/object_events/pics/people/boy.png",
+      "sha256": "63a9921d07eadcc1abab04f5dd357a630a517a5df9edc2517a50ca0d58eabe6e"
+    },
+    {
+      "path": "graphics/object_events/pics/people/prof_oak.png",
+      "sha256": "9ac53f6e5615d0cc4f78da06dd03c3d62808d60e634f051deaf3152411f83599"
+    },
+    {
+      "path": "graphics/object_events/pics/people/red_normal.png",
+      "sha256": "94eb37499a8bd663f47a0767c34b93569cf0c222a9906852943016e3a771054d"
+    },
+    {
+      "path": "graphics/object_events/pics/people/scientist.png",
+      "sha256": "0421b6307c965839a0d074a5e52e0d0a39b1f024f370f9dac512fa285655785e"
+    },
+    {
+      "path": "graphics/object_events/pics/people/worker_f.png",
+      "sha256": "a73099dc895f3bd0b7df3c0f710d4817ab037f1d97cd0713146167f9733d7f75"
+    }
+  ]
+}
